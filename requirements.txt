@@ -1,0 +1,4 @@
+flask
+discord
+google
+google-generativeai
